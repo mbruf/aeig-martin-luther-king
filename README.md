@@ -1,0 +1,1 @@
+Explicació detallada pel futur
