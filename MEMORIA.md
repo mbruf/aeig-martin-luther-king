@@ -11,3 +11,11 @@
 
 ## Pendent
 Història, valors, activitats, correus, xarxes, logo i fotos.
+
+## 24/12/2026: apartat de branques
+| Canvi | Justificació |
+|---|---|
+| Desplegable de branques al menú (al mòbil s'entra per la pàgina Branques) | Seguim l'exemple d'elcaudesantboi.cat; s'hi arriba més de pressa. |
+| Una pàgina per branca amb fitxa (curs, camisa, petit grup, projecte, lema, sortides, campaments) | Les famílies troben la informació de la seva branca en un sol lloc. |
+
+Pendent: omplir les cinc fitxes.

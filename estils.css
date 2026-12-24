@@ -21,3 +21,10 @@ main{padding:3rem 6vw;max-width:60rem;min-height:70vh}
 .cami h2{margin:0}.cami p{margin:0}
 .pendent{border:2px dashed var(--mostassa);padding:1rem}
 footer{padding:2rem 6vw;background:var(--cel)}
+.desplega{position:relative}
+.desplega>div{display:none;position:absolute;top:100%;left:0;z-index:1;background:var(--bosc);padding:.5rem 1rem;white-space:nowrap}
+.desplega>div a{display:block;padding:.3rem 0}
+.desplega:hover>div,.desplega:focus-within>div{display:block}
+@media (max-width:40rem){.desplega>div{display:none!important}}
+.fitxa{display:grid;grid-template-columns:max-content 1fr;gap:.6rem 1.5rem;background:var(--cel);padding:1.5rem}
+.fitxa dt{font-weight:700}.fitxa dd{margin:0}.falta{font-style:italic}
