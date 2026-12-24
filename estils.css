@@ -1,0 +1,23 @@
+/* Colors: canvia'ls aquí i canvien a tota la web */
+:root{--bosc:#17433a;--paper:#fbfcf8;--mostassa:#f2b83b;--cel:#d3e9ef;--tinta:#1d2b2a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--tinta);font:1.1rem/1.6 "Atkinson Hyperlegible",Verdana,sans-serif}
+h1,h2,.nom{font-family:"Bricolage Grotesque","Trebuchet MS",sans-serif;line-height:1.1}
+h1{font-size:clamp(2.6rem,9vw,5.5rem);font-weight:800;margin:0 0 1rem}
+h2{font-size:1.5rem;margin:2rem 0 .3rem}
+a{color:var(--bosc)}
+a:focus-visible{outline:3px solid var(--mostassa);outline-offset:3px}
+header{display:flex;flex-wrap:wrap;gap:.8rem 2rem;justify-content:space-between;padding:1rem 6vw;background:var(--bosc)}
+header a{color:var(--paper);text-decoration:none}
+.nom{font-weight:800}
+nav{display:flex;flex-wrap:wrap;gap:1.2rem}
+nav a[aria-current]{border-bottom:3px solid var(--mostassa)}
+main{padding:3rem 6vw;max-width:60rem;min-height:70vh}
+.portada{background:var(--cel);padding:3rem 2rem 6rem;clip-path:polygon(0 0,100% 0,100% 70%,50% 100%,0 70%)}
+.boto{display:inline-block;background:var(--mostassa);color:var(--tinta);padding:.7rem 1.2rem;border-radius:2rem;font-weight:700;text-decoration:none}
+.cami{list-style:none;padding:0;margin:2rem 0}
+.cami li{position:relative;padding:0 0 1.5rem 2rem;border-left:4px dashed var(--bosc)}
+.cami li::before{content:"";position:absolute;left:-12px;top:0;width:20px;height:20px;border-radius:50%;background:var(--mostassa)}
+.cami h2{margin:0}.cami p{margin:0}
+.pendent{border:2px dashed var(--mostassa);padding:1rem}
+footer{padding:2rem 6vw;background:var(--cel)}
