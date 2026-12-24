@@ -19,3 +19,13 @@ Història, valors, activitats, correus, xarxes, logo i fotos.
 | Una pàgina per branca amb fitxa (curs, camisa, petit grup, projecte, lema, sortides, campaments) | Les famílies troben la informació de la seva branca en un sol lloc. |
 
 Pendent: omplir les cinc fitxes.
+
+## 24/12/2026: pàgines de branca amb línia del temps
+| Canvi | Justificació |
+|---|---|
+| Foto de grup, explicació, fitxa, línia del temps i consell | Estructura inspirada en la plantilla triada. |
+| Textos i activitats resumits del PEA (15/6/2026) | Informació pròpia i fàcil de llegir per a les famílies. |
+| Color de cada pàgina segons la camisa | Identifica la branca d'un cop d'ull. |
+| Consell a `dades.js` | Cada curs només cal canviar un fitxer i les fotos. |
+
+Pendent: revisar els textos i el calendari, fotos autoritzades i noms del consell.
